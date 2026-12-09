@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/salexandr0s/cod">
+  <a href="https://github.com/salexandr0s/fieldpane">
     <img src="./assets/prod/fieldpane-black-web-icon-192x192.png" width="80" height="80" alt="fieldpane logo" />
   </a>
 </p>
@@ -9,7 +9,7 @@
 <p align="center">The open-source control plane for coding agents.</p>
 
 <p align="center">
-  <a href="https://github.com/salexandr0s/cod/releases"><strong>Download</strong></a> ·
+  <a href="https://github.com/salexandr0s/fieldpane/releases"><strong>Download</strong></a> ·
   <a href="./apps/mobile/README.md">Mobile</a> ·
   <a href="./docs/README.md">Docs</a> ·
   <a href="https://discord.gg/jn4EGJjrvv">Discord</a>
@@ -74,7 +74,7 @@ We wanted something performant, remote-ready, and truly open. If we ever go the 
 We have limited review capacity. Small, focused fixes are the most likely to be merged. Features need an approved discussion first.
 
 - Read [CONTRIBUTING.md](./CONTRIBUTING.md) before you report a bug or open a pull request.
-- Put feature requests in [Ideas](https://github.com/salexandr0s/cod/discussions/categories/ideas).
+- Put feature requests in [Ideas](https://github.com/salexandr0s/fieldpane/discussions/categories/ideas).
 - Build from source with the [development runbook](./docs/operations/00_development.md#first-checkout). The [architecture overview](./docs/internals/01_architecture.md) explains how it works.
 - Get help in [Discord](https://discord.gg/jn4EGJjrvv).
 

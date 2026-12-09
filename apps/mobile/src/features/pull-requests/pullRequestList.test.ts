@@ -445,7 +445,7 @@ describe("pullRequestProjectChoices", () => {
     environmentId,
     title: "Fieldpane",
     workspaceRoot: `/work/${id}`,
-    repositoryIdentity: { canonicalKey: "github.com/salexandr0s/cod" },
+    repositoryIdentity: { canonicalKey: "github.com/salexandr0s/fieldpane" },
   });
   const projects = [project("main", laptop), project("worktree", laptop), project("main", desktop)];
   const choices = (

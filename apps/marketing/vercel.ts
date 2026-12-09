@@ -29,12 +29,12 @@ export const config: VercelConfig = {
   redirects: [
     {
       source: "/app",
-      destination: "https://github.com/salexandr0s/cod#install",
+      destination: "https://github.com/salexandr0s/fieldpane#install",
       permanent: false,
     },
     {
       source: "/mobile",
-      destination: "https://github.com/salexandr0s/cod/blob/main/apps/mobile/README.md",
+      destination: "https://github.com/salexandr0s/fieldpane/blob/main/apps/mobile/README.md",
       permanent: false,
     },
   ],

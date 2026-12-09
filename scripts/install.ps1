@@ -1,7 +1,7 @@
 # Installs the Fieldpane CLI from a GitHub Release archive on Windows. Needs
 # only PowerShell 5.1+; no Node, npm, or compiler.
 #
-#   irm https://raw.githubusercontent.com/salexandr0s/cod/main/scripts/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/salexandr0s/fieldpane/main/scripts/install.ps1 | iex
 #
 # Environment:
 #   FIELDPANE_CHANNEL           release train to follow: stable, nightly, or preview
@@ -16,7 +16,7 @@
 $ErrorActionPreference = "Stop"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$repo = "salexandr0s/cod"
+$repo = "salexandr0s/fieldpane"
 $baseUrl = if ($env:FIELDPANE_RELEASE_BASE_URL) { $env:FIELDPANE_RELEASE_BASE_URL.TrimEnd("/") } else { "https://github.com/$repo/releases/download" }
 $fieldpaneHome = if ($env:FIELDPANE_HOME) { $env:FIELDPANE_HOME } else { Join-Path $HOME ".fieldpane" }
 $binDir = if ($env:FIELDPANE_INSTALL_BIN_DIR) { $env:FIELDPANE_INSTALL_BIN_DIR } else { Join-Path $HOME ".local\bin" }

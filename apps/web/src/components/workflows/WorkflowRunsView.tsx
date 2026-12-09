@@ -33,7 +33,8 @@ import {
   workflowRunInvolves,
 } from "@fieldpane/client-runtime/workflows";
 
-const WORKFLOWS_GUIDE_URL = "https://github.com/salexandr0s/cod/blob/main/docs/user/workflows.md";
+const WORKFLOWS_GUIDE_URL =
+  "https://github.com/salexandr0s/fieldpane/blob/main/docs/user/workflows.md";
 const EVERY_WORKFLOW = "";
 const TABS: ReadonlyArray<{ readonly value: WorkflowListTab; readonly label: string }> = [
   {

@@ -531,7 +531,7 @@ export type FieldpaneConnectTroubleshootingSection =
 export function fieldpaneConnectTroubleshootingUrl(
   section: FieldpaneConnectTroubleshootingSection,
 ): string {
-  return `https://github.com/salexandr0s/cod/blob/main/docs/user/fieldpane-connect-troubleshooting.md#${section}`;
+  return `https://github.com/salexandr0s/fieldpane/blob/main/docs/user/fieldpane-connect-troubleshooting.md#${section}`;
 }
 
 const REACHABILITY_SECTION = {

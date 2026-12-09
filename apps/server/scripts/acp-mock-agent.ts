@@ -1397,7 +1397,7 @@ const program = Effect.gen(function* () {
                 sources: [
                   { type: "url", url: "https://t3.codes" },
                   { type: "url", url: "https://t3.codes" },
-                  { type: "url", url: "https://github.com/salexandr0s/cod" },
+                  { type: "url", url: "https://github.com/salexandr0s/fieldpane" },
                 ],
               },
               id: "grok-web-search",

@@ -4409,8 +4409,8 @@ it.layer(layerTest)("OrchestrationV2LayerLive lifecycle", (it) => {
         branch: null,
         worktreePath: null,
       });
-      const key = { host: "github.com", repository: "salexandr0s/cod", number: 7 };
-      const url = "https://github.com/salexandr0s/cod/pull/7";
+      const key = { host: "github.com", repository: "salexandr0s/fieldpane", number: 7 };
+      const url = "https://github.com/salexandr0s/fieldpane/pull/7";
       // The web, desktop and mobile clients dispatch watch changes directly. Theirs land after
       // every read the agent's start makes and ahead of its own registration.
       const clientStartAndStop = Effect.forEach([true, false], (watching) =>
@@ -4477,7 +4477,7 @@ it.layer(layerTest)("OrchestrationV2LayerLive lifecycle", (it) => {
         branch: null,
         worktreePath: null,
       });
-      const url = "https://github.com/salexandr0s/cod/pull/7";
+      const url = "https://github.com/salexandr0s/fieldpane/pull/7";
       const hold = Effect.all({ reached: Deferred.make<void>(), release: Deferred.make<void>() });
       const stopHold = yield* hold;
       const startHold = yield* hold;
@@ -4841,14 +4841,14 @@ it.layer(layerTest)("OrchestrationV2LayerLive lifecycle", (it) => {
         branch: null,
         worktreePath: process.cwd(),
       });
-      const key = { host: "github.com", repository: "salexandr0s/cod", number: 7 };
+      const key = { host: "github.com", repository: "salexandr0s/fieldpane", number: 7 };
       yield* orchestrator.dispatch({
         type: "thread.pull-request.watch",
         commandId: CommandId.make(`${prefix}-start`),
         threadId,
         ...key,
         watching: true,
-        link: { url: "https://github.com/salexandr0s/cod/pull/7", source: "agent" },
+        link: { url: "https://github.com/salexandr0s/fieldpane/pull/7", source: "agent" },
       });
       const started = (yield* orchestrator.getThreadShell(threadId))?.pullRequests?.[0]?.watch;
       assert.isDefined(started);

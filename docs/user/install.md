@@ -14,16 +14,16 @@ Fieldpane reads project configuration from `fieldpane.json` and stores server se
 
 ## Command line
 
-The installers below require a matching CLI archive on the [fork’s releases page](https://github.com/salexandr0s/cod/releases).
+The installers below require a matching CLI archive on the [fork’s releases page](https://github.com/salexandr0s/fieldpane/releases).
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/salexandr0s/cod/main/scripts/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/salexandr0s/fieldpane/main/scripts/install.sh | sh
 ```
 
 On Windows, in PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/salexandr0s/cod/main/scripts/install.ps1 | iex
+irm https://raw.githubusercontent.com/salexandr0s/fieldpane/main/scripts/install.ps1 | iex
 ```
 
 This installs the `fieldpane` command to `~/.local/bin`. If that folder is not on your
@@ -67,8 +67,8 @@ run a server there, build it from source with `vp`, which provides the Node vers
 ([Install vp](../operations/00_development.md#first-checkout)):
 
 ```bash
-git clone https://github.com/salexandr0s/cod
-cd Fieldpane && vp i && vp run build:desktop
+git clone https://github.com/salexandr0s/fieldpane
+cd fieldpane && vp i && vp run build:desktop
 node apps/server/dist/bin.mjs
 ```
 
@@ -77,7 +77,7 @@ update it with `git pull` and a rebuild.
 
 ## Desktop app
 
-Find packaged artifacts on the [Fieldpane releases page](https://github.com/salexandr0s/cod/releases), or [build a desktop artifact](../operations/00_development.md#desktop-artifacts) from this checkout.
+Find packaged artifacts on the [Fieldpane releases page](https://github.com/salexandr0s/fieldpane/releases), or [build a desktop artifact](../operations/00_development.md#desktop-artifacts) from this checkout.
 
 ### Linux
 

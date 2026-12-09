@@ -105,7 +105,7 @@ export const SHOWCASE_PROJECTS = [
     id: "fieldpane",
     title: "Fieldpane",
     directory: "fieldpane",
-    repositoryUrl: "https://github.com/salexandr0s/cod.git",
+    repositoryUrl: "https://github.com/salexandr0s/fieldpane.git",
     favicon: PROJECT_FAVICONS.fieldpane,
   },
   {
@@ -289,7 +289,7 @@ async function seedFieldpaneWorkspace(workspaceRoot: string): Promise<void> {
   );
   await initializeRepository({
     workspaceRoot,
-    repositoryUrl: "https://github.com/salexandr0s/cod.git",
+    repositoryUrl: "https://github.com/salexandr0s/fieldpane.git",
     commitMessage: "Show connected environments",
   });
   await runGit(workspaceRoot, ["checkout", "-b", "feat/remote-command-center"]);

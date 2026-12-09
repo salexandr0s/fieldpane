@@ -1307,7 +1307,7 @@ it.effect("matches a typed capital sigma against a final sigma", () =>
           id: "p1",
           title: "fieldpane",
           workspaceRoot: "/a",
-          repository: "salexandr0s/cod",
+          repository: "salexandr0s/fieldpane",
         }),
       ],
       providers: [

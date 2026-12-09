@@ -1,4 +1,4 @@
-const REPO = "salexandr0s/cod";
+const REPO = "salexandr0s/fieldpane";
 
 export const RELEASES_URL = `https://github.com/${REPO}/releases`;
 export const NIGHTLY_RELEASES_URL = `${RELEASES_URL}?q=nightly&expanded=true`;

@@ -156,10 +156,10 @@ describe("desktop update UI helpers", () => {
     "falls back to upstream for an invalid configured repository: %s",
     (repository) => {
       expect(getDesktopUpdateReleaseHistoryUrl(repository)).toBe(
-        "https://github.com/salexandr0s/cod/releases",
+        "https://github.com/salexandr0s/fieldpane/releases",
       );
       expect(getDesktopUpdateReleaseUrl("1.2.3", repository)).toBe(
-        "https://github.com/salexandr0s/cod/releases/tag/v1.2.3",
+        "https://github.com/salexandr0s/fieldpane/releases/tag/v1.2.3",
       );
     },
   );

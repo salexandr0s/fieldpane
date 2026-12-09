@@ -2,7 +2,7 @@
 async function fetchGithubStars(): Promise<string> {
   const token = process.env.GITHUB_TOKEN;
   try {
-    const response = await fetch("https://api.github.com/repos/salexandr0s/cod", {
+    const response = await fetch("https://api.github.com/repos/salexandr0s/fieldpane", {
       headers: token ? { Authorization: `Bearer ${token}` } : {},
     });
     if (!response.ok) throw new Error(`GitHub API responded ${response.status}`);

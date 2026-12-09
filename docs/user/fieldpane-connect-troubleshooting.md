@@ -161,7 +161,7 @@ If Fieldpane on the host disappears when SSH closes, see
 ## Report a problem
 
 If none of this helps, open an issue on
-[GitHub](https://github.com/salexandr0s/cod/issues). Include:
+[GitHub](https://github.com/salexandr0s/fieldpane/issues). Include:
 
 - The text from **Copy diagnostics** in the environment's **Details**.
 - The output of `fieldpane connect status` on the host.

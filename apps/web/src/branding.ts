@@ -30,5 +30,6 @@ export const APP_DISPLAY_NAME =
   injectedDesktopAppBranding?.displayName ??
   formatAppDisplayName({ baseName: APP_BASE_NAME, stageLabel: APP_STAGE_LABEL });
 export const APP_VERSION = import.meta.env.APP_VERSION || "0.0.0";
-export const DESKTOP_DOWNLOAD_URL = "https://github.com/salexandr0s/cod/releases";
-export const MOBILE_APP_URL = "https://github.com/salexandr0s/cod/blob/main/apps/mobile/README.md";
+export const DESKTOP_DOWNLOAD_URL = "https://github.com/salexandr0s/fieldpane/releases";
+export const MOBILE_APP_URL =
+  "https://github.com/salexandr0s/fieldpane/blob/main/apps/mobile/README.md";

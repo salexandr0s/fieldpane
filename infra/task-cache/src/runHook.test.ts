@@ -209,7 +209,7 @@ it("installs without masking .profile and configures CI through bash", async () 
     const githubEnv = NodePath.join(home, "github-env");
     await run([process.execPath, NodePath.join(import.meta.dirname, "../scripts/install-ci.ts")], {
       FIELDPANE_TASK_CACHE_READ_TOKEN: "read-only-fixture-token-01234567890123456789",
-      GITHUB_REPOSITORY: "salexandr0s/cod",
+      GITHUB_REPOSITORY: "salexandr0s/fieldpane",
       GITHUB_ACTIONS: "true",
       GITHUB_ENV: githubEnv,
       RUNNER_TEMP: home,

@@ -78,7 +78,8 @@ async function download(url, file) {
 async function install(dir, key) {
   const archive = `fieldpane-${version}-${key}.${process.platform === "win32" ? "zip" : "tar.gz"}`;
   const base = (
-    process.env.FIELDPANE_RELEASE_BASE_URL || "https://github.com/salexandr0s/cod/releases/download"
+    process.env.FIELDPANE_RELEASE_BASE_URL ||
+    "https://github.com/salexandr0s/fieldpane/releases/download"
   ).replace(/\/+$/, "");
   const sums = await (await get(`${base}/v${version}/SHA256SUMS`)).text();
   const expected = /^([0-9a-f]{64})\s+\*?(.+)$/im;
@@ -179,7 +180,7 @@ async function main() {
   if (!SUPPORTED.includes(key)) {
     throw new Error(
       `no Fieldpane CLI build is available for ${key} (supported: ${SUPPORTED.join(", ")}).\n` +
-        "The desktop app is at https://github.com/salexandr0s/cod/releases",
+        "The desktop app is at https://github.com/salexandr0s/fieldpane/releases",
     );
   }
   const dir = path.join(fieldpaneHome(), "runtime", "versions", version);

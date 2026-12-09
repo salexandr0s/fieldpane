@@ -12,7 +12,7 @@ curl -fsSL https://vite.plus | bash
 On Windows, clone with long paths enabled so `.repos/` checks out cleanly:
 
 ```powershell
-git clone -c core.longpaths=true https://github.com/salexandr0s/cod.git
+git clone -c core.longpaths=true https://github.com/salexandr0s/fieldpane.git
 ```
 
 From the repository root:
@@ -26,11 +26,11 @@ Open the pairing URL printed by the dev runner (the bare origin does not authent
 
 ## Forge mirror (optional)
 
-GitHub is the source of truth; [source.tanstack.com/@salexandr0s/cod](https://source.tanstack.com/@pingdotgg/t3code) is the upstream project’s two-way mirror:
+GitHub is the source of truth; [source.tanstack.com/@pingdotgg/t3code](https://source.tanstack.com/@pingdotgg/t3code) is the upstream project’s two-way mirror:
 
 ```sh
 git remote set-url origin https://source.tanstack.com/@pingdotgg/t3code.git
-git remote add github https://github.com/salexandr0s/cod.git
+git remote add github https://github.com/salexandr0s/fieldpane.git
 src auth login --web && src auth setup-git
 ```
 

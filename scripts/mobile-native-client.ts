@@ -879,7 +879,7 @@ const buildOnBlacksmith = Effect.fn("nativeClient.buildOnBlacksmith")(
     )
       return false;
     if (!(yield* isCommandAvailable("gh"))) return false;
-    const repository = environment.FIELDPANE_NATIVE_CLIENT_REPOSITORY ?? "salexandr0s/cod";
+    const repository = environment.FIELDPANE_NATIVE_CLIENT_REPOSITORY ?? "salexandr0s/fieldpane";
     const { repo } = yield* roots;
     const sha = yield* command("git", ["rev-parse", "HEAD"], false, repo);
     const pushed = yield* command(

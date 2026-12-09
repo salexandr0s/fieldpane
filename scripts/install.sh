@@ -2,7 +2,7 @@
 # Installs the Fieldpane CLI from a GitHub Release archive. Needs only sh, tar,
 # sha256sum or shasum, and curl or wget; no Node, npm, or compiler.
 #
-#   curl -fsSL https://raw.githubusercontent.com/salexandr0s/cod/main/scripts/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/salexandr0s/fieldpane/main/scripts/install.sh | sh
 #
 # Environment:
 #   FIELDPANE_CHANNEL           release train to follow: stable, nightly, or preview
@@ -17,7 +17,7 @@
 # instead of fetching the release again.
 set -eu
 
-repo="salexandr0s/cod"
+repo="salexandr0s/fieldpane"
 base_url="${FIELDPANE_RELEASE_BASE_URL:-https://github.com/${repo}/releases/download}"
 default_home="$HOME/.fieldpane"
 fieldpane_home="${FIELDPANE_HOME:-$default_home}"
@@ -168,7 +168,7 @@ case "$(uname -m)" in
   *) fail "unsupported architecture $(uname -m)" ;;
 esac
 if [ "${platform}-${arch}" = darwin-x64 ]; then
-  fail "there is no fieldpane CLI for Intel Macs. Install the desktop app from https://github.com/salexandr0s/cod/releases, or run a server from source: https://github.com/${repo}/blob/main/docs/user/install.md#intel-macs"
+  fail "there is no fieldpane CLI for Intel Macs. Install the desktop app from https://github.com/salexandr0s/fieldpane/releases, or run a server from source: https://github.com/${repo}/blob/main/docs/user/install.md#intel-macs"
 fi
 command -v tar >/dev/null 2>&1 || fail "tar is required"
 if command -v sha256sum >/dev/null 2>&1; then

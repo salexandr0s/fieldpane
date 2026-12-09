@@ -549,7 +549,7 @@ if ! fieldpane_runtime_ready; then
     elif command -v wget >/dev/null 2>&1; then wget -q --timeout=30 --tries=1 "$1" -O "$2"
     else printf 'Remote host needs curl or wget to download %s.\\n' "$FIELDPANE_ARCHIVE" >&2; exit 1
     fi || {
-      printf 'Could not download fieldpane %s from %s. If this host cannot reach it, install Fieldpane %s on it with https://raw.githubusercontent.com/salexandr0s/cod/main/scripts/install.sh (FIELDPANE_VERSION=%s; FIELDPANE_RELEASE_BASE_URL selects a mirror).\\n' "$FIELDPANE_ARCHIVE_VERSION" "$1" "$FIELDPANE_ARCHIVE_VERSION" "$FIELDPANE_ARCHIVE_VERSION" >&2
+      printf 'Could not download fieldpane %s from %s. If this host cannot reach it, install Fieldpane %s on it with https://raw.githubusercontent.com/salexandr0s/fieldpane/main/scripts/install.sh (FIELDPANE_VERSION=%s; FIELDPANE_RELEASE_BASE_URL selects a mirror).\\n' "$FIELDPANE_ARCHIVE_VERSION" "$1" "$FIELDPANE_ARCHIVE_VERSION" "$FIELDPANE_ARCHIVE_VERSION" >&2
       exit 1
     }
   }

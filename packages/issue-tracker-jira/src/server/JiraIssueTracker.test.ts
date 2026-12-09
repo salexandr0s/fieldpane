@@ -483,7 +483,7 @@ describe("JiraIssueTracker", () => {
     }),
   );
 
-  // https://github.com/salexandr0s/cod/pull/38003#issuecomment-7101618257
+  // https://github.com/pingdotgg/t3code/pull/38003#issuecomment-7101618257
   it.effect("posts a service desk comment as an internal note", () =>
     Effect.gen(function* () {
       const { tracker, requests } = fakeJira({
